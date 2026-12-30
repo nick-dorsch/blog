@@ -1,0 +1,24 @@
+---
+import Base from '../../layouts/Base.astro';
+import Feed from '../../components/Feed.astro';
+import { countTags, getPosts, tagSlug } from '../../lib/posts';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  const tags = countTags(posts);
+  return tags.map(({ tag, slug }) => ({
+    params: { tag: slug },
+    props: {
+      tag,
+      tags,
+      posts: posts.filter((post) => post.data.tags.some((t) => tagSlug(t) === slug)),
+    },
+  }));
+}
+
+const { tag, tags, posts } = Astro.props;
+---
+
+<Base title={`Posts tagged “${tag}”`}>
+  <Feed posts={posts} tags={tags} current={Astro.params.tag} />
+</Base>

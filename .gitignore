@@ -12,3 +12,16 @@ wheels/
 /.quarto/
 .jupyter_cache/
 drafts/
+
+# Astro
+node_modules/
+dist/
+.astro/
+.wrangler/
+
+# Old Quarto output
+/_site/
+
+# Nix / direnv
+.direnv/
+result

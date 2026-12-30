@@ -1,0 +1,150 @@
+<svg width="976pt" height="727pt"
+ viewBox="0.00 0.00 976.00 727.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 723.5)">
+
+<g id="clust1" class="cluster">
+<title>clusterreservoir (3)</title>
+<path fill="none" stroke="#d5c2a6" d="M181.36,-477.62C181.36,-477.62 455.36,-477.62 455.36,-477.62 461.36,-477.62 467.36,-483.62 467.36,-489.62 467.36,-489.62 467.36,-699.5 467.36,-699.5 467.36,-705.5 461.36,-711.5 455.36,-711.5 455.36,-711.5 181.36,-711.5 181.36,-711.5 175.36,-711.5 169.36,-705.5 169.36,-699.5 169.36,-699.5 169.36,-489.62 169.36,-489.62 169.36,-483.62 175.36,-477.62 181.36,-477.62"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="414.74" y="-485.57" font-family="Merriweather, serif" font-size="14.00">reservoir (3)</text>
+</g>
+<g id="clust2" class="cluster">
+<title>clustercore (155)</title>
+<path fill="none" stroke="#d5c2a6" d="M166.36,-8C166.36,-8 370.36,-8 370.36,-8 376.36,-8 382.36,-14 382.36,-20 382.36,-20 382.36,-446.12 382.36,-446.12 382.36,-452.12 376.36,-458.12 370.36,-458.12 370.36,-458.12 166.36,-458.12 166.36,-458.12 160.36,-458.12 154.36,-452.12 154.36,-446.12 154.36,-446.12 154.36,-20 154.36,-20 154.36,-14 160.36,-8 166.36,-8"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="337.99" y="-15.95" font-family="Merriweather, serif" font-size="14.00">core (155)</text>
+</g>
+<!-- core_scatter -->
+<g id="node1" class="node">
+<title>core_scatter</title>
+<ellipse fill="none" stroke="#d5c2a6" cx="73.36" cy="-420.25" rx="73.36" ry="42.25"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="73.36" y="-432.82" font-family="Merriweather, serif" font-size="14.00">core_scatter</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="73.36" y="-415.57" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="73.36" y="-398.32" font-family="Merriweather, serif" font-size="14.00">Halfnormal</text>
+</g>
+<!-- true_logit_porosity -->
+<g id="node9" class="node">
+<title>true_logit_porosity</title>
+<ellipse fill="none" stroke="#d5c2a6" cx="268.36" cy="-299.75" rx="106.24" ry="42.25"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="268.36" y="-312.32" font-family="Merriweather, serif" font-size="14.00">true_logit_porosity</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="268.36" y="-295.07" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="268.36" y="-277.82" font-family="Merriweather, serif" font-size="14.00">Normal</text>
+</g>
+<!-- core_scatter&#45;&gt;true_logit_porosity -->
+<g id="edge6" class="edge">
+<title>core_scatter&#45;&gt;true_logit_porosity</title>
+<path fill="none" stroke="#d5c2a6" d="M123.33,-388.89C147.04,-374.47 175.72,-357.05 201.3,-341.5"/>
+<polygon fill="#d5c2a6" stroke="#d5c2a6" points="202.91,-344.62 209.64,-336.43 199.27,-338.64 202.91,-344.62"/>
+</g>
+<!-- reservoir_intercept_sigma -->
+<g id="node2" class="node">
+<title>reservoir_intercept_sigma</title>
+<ellipse fill="none" stroke="#d5c2a6" cx="621.36" cy="-661.25" rx="143.37" ry="42.25"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="621.36" y="-673.82" font-family="Merriweather, serif" font-size="14.00">reservoir_intercept_sigma</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="621.36" y="-656.57" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="621.36" y="-639.32" font-family="Merriweather, serif" font-size="14.00">Halfnormal</text>
+</g>
+<!-- reservoir_intercept -->
+<g id="node6" class="node">
+<title>reservoir_intercept</title>
+<polygon fill="none" stroke="#d5c2a6" points="426.99,-570.62 273.74,-570.62 273.74,-510.87 426.99,-510.87 426.99,-570.62"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="350.36" y="-553.32" font-family="Merriweather, serif" font-size="14.00">reservoir_intercept</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="350.36" y="-536.07" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="350.36" y="-518.82" font-family="Merriweather, serif" font-size="14.00">Deterministic</text>
+</g>
+<!-- reservoir_intercept_sigma&#45;&gt;reservoir_intercept -->
+<g id="edge1" class="edge">
+<title>reservoir_intercept_sigma&#45;&gt;reservoir_intercept</title>
+<path fill="none" stroke="#d5c2a6" d="M542.25,-625.65C506.13,-609.86 463.51,-591.22 427.62,-575.53"/>
+<polygon fill="#d5c2a6" stroke="#d5c2a6" points="429.15,-572.38 418.59,-571.58 426.35,-578.79 429.15,-572.38"/>
+</g>
+<!-- depth_slope -->
+<g id="node3" class="node">
+<title>depth_slope</title>
+<ellipse fill="none" stroke="#d5c2a6" cx="89.36" cy="-540.75" rx="71.77" ry="42.25"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="89.36" y="-553.32" font-family="Merriweather, serif" font-size="14.00">depth_slope</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="89.36" y="-536.07" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="89.36" y="-518.82" font-family="Merriweather, serif" font-size="14.00">Normal</text>
+</g>
+<!-- expected_logit_porosity -->
+<g id="node7" class="node">
+<title>expected_logit_porosity</title>
+<polygon fill="none" stroke="#d5c2a6" points="360.74,-450.12 175.99,-450.12 175.99,-390.37 360.74,-390.37 360.74,-450.12"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="268.36" y="-432.82" font-family="Merriweather, serif" font-size="14.00">expected_logit_porosity</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="268.36" y="-415.57" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="268.36" y="-398.32" font-family="Merriweather, serif" font-size="14.00">Deterministic</text>
+</g>
+<!-- depth_slope&#45;&gt;expected_logit_porosity -->
+<g id="edge4" class="edge">
+<title>depth_slope&#45;&gt;expected_logit_porosity</title>
+<path fill="none" stroke="#d5c2a6" d="M128.92,-505.1C140.35,-495.74 153.07,-485.91 165.36,-477.62 176.39,-470.19 188.49,-462.89 200.39,-456.13"/>
+<polygon fill="#d5c2a6" stroke="#d5c2a6" points="201.97,-459.25 208.99,-451.32 198.56,-453.14 201.97,-459.25"/>
+</g>
+<!-- global_intercept -->
+<g id="node4" class="node">
+<title>global_intercept</title>
+<ellipse fill="none" stroke="#d5c2a6" cx="875.36" cy="-661.25" rx="92.98" ry="42.25"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="875.36" y="-673.82" font-family="Merriweather, serif" font-size="14.00">global_intercept</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="875.36" y="-656.57" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="875.36" y="-639.32" font-family="Merriweather, serif" font-size="14.00">Normal</text>
+</g>
+<!-- global_intercept&#45;&gt;reservoir_intercept -->
+<g id="edge3" class="edge">
+<title>global_intercept&#45;&gt;reservoir_intercept</title>
+<path fill="none" stroke="#d5c2a6" d="M809.11,-631.19C797.35,-626.69 785.1,-622.4 773.36,-619 659.98,-586.09 525.25,-564.36 438.82,-552.55"/>
+<polygon fill="#d5c2a6" stroke="#d5c2a6" points="439.36,-549.1 428.98,-551.23 438.42,-556.03 439.36,-549.1"/>
+</g>
+<!-- reservoir_intercept_offset -->
+<g id="node5" class="node">
+<title>reservoir_intercept_offset</title>
+<ellipse fill="none" stroke="#d5c2a6" cx="318.36" cy="-661.25" rx="141.24" ry="42.25"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="318.36" y="-673.82" font-family="Merriweather, serif" font-size="14.00">reservoir_intercept_offset</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="318.36" y="-656.57" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="318.36" y="-639.32" font-family="Merriweather, serif" font-size="14.00">Normal</text>
+</g>
+<!-- reservoir_intercept_offset&#45;&gt;reservoir_intercept -->
+<g id="edge2" class="edge">
+<title>reservoir_intercept_offset&#45;&gt;reservoir_intercept</title>
+<path fill="none" stroke="#d5c2a6" d="M329.55,-618.8C332.78,-606.87 336.29,-593.87 339.49,-582"/>
+<polygon fill="#d5c2a6" stroke="#d5c2a6" points="342.83,-583.08 342.06,-572.51 336.07,-581.25 342.83,-583.08"/>
+</g>
+<!-- reservoir_intercept&#45;&gt;expected_logit_porosity -->
+<g id="edge5" class="edge">
+<title>reservoir_intercept&#45;&gt;expected_logit_porosity</title>
+<path fill="none" stroke="#d5c2a6" d="M330.09,-510.46C319.55,-495.22 306.52,-476.39 295.15,-459.96"/>
+<polygon fill="#d5c2a6" stroke="#d5c2a6" points="298.11,-458.09 289.54,-451.86 292.36,-462.07 298.11,-458.09"/>
+</g>
+<!-- expected_logit_porosity&#45;&gt;true_logit_porosity -->
+<g id="edge7" class="edge">
+<title>expected_logit_porosity&#45;&gt;true_logit_porosity</title>
+<path fill="none" stroke="#d5c2a6" d="M268.36,-389.96C268.36,-378.94 268.36,-366.04 268.36,-353.53"/>
+<polygon fill="#d5c2a6" stroke="#d5c2a6" points="271.86,-353.74 268.36,-343.74 264.86,-353.74 271.86,-353.74"/>
+</g>
+<!-- true_core_porosity -->
+<g id="node8" class="node">
+<title>true_core_porosity</title>
+<polygon fill="none" stroke="#d5c2a6" points="342.74,-221.5 193.99,-221.5 193.99,-161.75 342.74,-161.75 342.74,-221.5"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="268.36" y="-204.2" font-family="Merriweather, serif" font-size="14.00">true_core_porosity</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="268.36" y="-186.95" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="268.36" y="-169.7" font-family="Merriweather, serif" font-size="14.00">Deterministic</text>
+</g>
+<!-- porosity_obs -->
+<g id="node10" class="node">
+<title>porosity_obs</title>
+<ellipse fill="#3f342a" stroke="#d5c2a6" cx="268.36" cy="-83.5" rx="74.95" ry="42.25"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="268.36" y="-96.07" font-family="Merriweather, serif" font-size="14.00">porosity_obs</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="268.36" y="-78.82" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="268.36" y="-61.57" font-family="Merriweather, serif" font-size="14.00">Normal</text>
+</g>
+<!-- true_core_porosity&#45;&gt;porosity_obs -->
+<g id="edge9" class="edge">
+<title>true_core_porosity&#45;&gt;porosity_obs</title>
+<path fill="none" stroke="#d5c2a6" d="M268.36,-161.34C268.36,-153.84 268.36,-145.53 268.36,-137.23"/>
+<polygon fill="#d5c2a6" stroke="#d5c2a6" points="271.86,-137.51 268.36,-127.51 264.86,-137.51 271.86,-137.51"/>
+</g>
+<!-- true_logit_porosity&#45;&gt;true_core_porosity -->
+<g id="edge8" class="edge">
+<title>true_logit_porosity&#45;&gt;true_core_porosity</title>
+<path fill="none" stroke="#d5c2a6" d="M268.36,-257.11C268.36,-249.24 268.36,-241.03 268.36,-233.19"/>
+<polygon fill="#d5c2a6" stroke="#d5c2a6" points="271.86,-233.21 268.36,-223.21 264.86,-233.21 271.86,-233.21"/>
+</g>
+</g>
+</svg>

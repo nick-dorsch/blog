@@ -1,0 +1,16 @@
+{
+  // Static site served by Cloudflare Workers. Deploy with `just deploy`, or
+  // connect the repository in the Cloudflare dashboard (Workers Builds) with
+  // build command `npm run build` and deploy command `npx wrangler deploy`.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "dorschblog",
+  "compatibility_date": "2026-12-01",
+  // Serve the site at this address. Cloudflare creates the DNS record and
+  // certificate on deploy; the zone (ld-informatics.com) is already on Cloudflare.
+  // Keep in step with `site` in astro.config.mjs.
+  "routes": [{ "pattern": "blog.ld-informatics.com", "custom_domain": true }],
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  }
+}

@@ -1,0 +1,299 @@
+---
+import { render } from 'astro:content';
+import { getImage } from 'astro:assets';
+import 'katex/dist/katex.min.css';
+import '../../styles/prose.css';
+import Base from '../../layouts/Base.astro';
+import TagList from '../../components/TagList.astro';
+import { formatDate, getPosts, slugOf } from '../../lib/posts';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.map((post, i) => ({
+    params: { slug: slugOf(post) },
+    props: { post, newer: posts[i - 1], older: posts[i + 1] },
+  }));
+}
+
+const { post, newer, older } = Astro.props;
+const { title, subtitle, date, tags, image } = post.data;
+const { Content, headings } = await render(post);
+
+const toc = headings.filter((h) => h.depth <= 3 && h.slug !== 'footnote-label');
+const topDepth = Math.min(...toc.map((h) => h.depth));
+const hasMermaid = post.body?.includes('```mermaid') ?? false;
+const social =
+  image && image.format !== 'svg'
+    ? (await getImage({ src: image, width: 1200, format: 'jpg' })).src
+    : undefined;
+---
+
+<Base title={title} description={subtitle} image={social} article>
+  <article class="shell post">
+    <header class="post-header">
+      <p class="meta">
+        <time datetime={date.toISOString()}>{formatDate(date)}</time>
+      </p>
+      <h1>{title}</h1>
+      {subtitle && <p class="subtitle">{subtitle}</p>}
+      <TagList tags={tags} />
+    </header>
+
+    {
+      toc.length > 2 && (
+        <aside class="toc">
+          <nav aria-labelledby="toc-title">
+            <p id="toc-title">Contents</p>
+            <ul>
+              {toc.map((h) => (
+                <li class={`depth-${h.depth - topDepth}`}>
+                  <a href={`#${h.slug}`}>{h.text}</a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        </aside>
+      )
+    }
+
+    <div class="prose">
+      <Content />
+    </div>
+
+    <nav class="pager" aria-label="More posts">
+      {
+        older ? (
+          <a class="older" href={`/posts/${slugOf(older)}/`}>
+            <span>Previous</span>
+            {older.data.title}
+          </a>
+        ) : (
+          <span />
+        )
+      }
+      {
+        newer && (
+          <a class="newer" href={`/posts/${slugOf(newer)}/`}>
+            <span>Next</span>
+            {newer.data.title}
+          </a>
+        )
+      }
+    </nav>
+  </article>
+
+  {
+    hasMermaid && (
+      <script>
+        import mermaid from 'mermaid';
+
+        const css = getComputedStyle(document.documentElement);
+        const token = (name: string) => css.getPropertyValue(name).trim();
+
+        mermaid.initialize({
+          startOnLoad: false,
+          theme: 'base',
+          fontFamily: token('--font'),
+          themeVariables: {
+            fontSize: '14px',
+            background: token('--bg'),
+            primaryColor: token('--surface-strong'),
+            primaryBorderColor: token('--border-strong'),
+            primaryTextColor: token('--text'),
+            secondaryColor: token('--surface'),
+            tertiaryColor: token('--bg'),
+            lineColor: token('--text-muted'),
+            textColor: token('--text'),
+            clusterBkg: 'transparent',
+            clusterBorder: token('--border'),
+            edgeLabelBackground: token('--bg'),
+          },
+        });
+        // Lay diagrams out once the web font is in, so labels are measured correctly.
+        document.fonts.ready.then(() => mermaid.run({ querySelector: 'pre.mermaid' }));
+      </script>
+    )
+  }
+
+  <script>
+    // Highlight the section being read in the table of contents.
+    const links = new Map<string, HTMLAnchorElement>();
+    document.querySelectorAll<HTMLAnchorElement>('.toc a').forEach((a) => {
+      links.set(decodeURIComponent(a.hash.slice(1)), a);
+    });
+    if (links.size > 0) {
+      const headings = [...links.keys()]
+        .map((id) => document.getElementById(id))
+        .filter((el): el is HTMLElement => el !== null);
+      const update = () => {
+        let current = headings[0];
+        for (const heading of headings) {
+          if (heading.getBoundingClientRect().top <= 120) current = heading;
+        }
+        links.forEach((a, id) => a.classList.toggle('active', id === current?.id));
+      };
+      let queued = false;
+      addEventListener(
+        'scroll',
+        () => {
+          if (queued) return;
+          queued = true;
+          requestAnimationFrame(() => {
+            queued = false;
+            update();
+          });
+        },
+        { passive: true },
+      );
+      update();
+    }
+  </script>
+</Base>
+
+<style>
+  .post {
+    display: grid;
+    grid-template-columns: minmax(0, var(--measure));
+    justify-content: center;
+    column-gap: 4rem;
+  }
+
+  .post-header {
+    margin-bottom: 2.5rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .post-header .meta {
+    margin: 0 0 0.6rem;
+  }
+
+  h1 {
+    margin: 0;
+    font-size: clamp(1.9rem, 1.2rem + 2.6vw, 2.6rem);
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  .subtitle {
+    margin: 0.75rem 0 0;
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    font-style: italic;
+    line-height: 1.5;
+  }
+
+  .post-header :global(.tags) {
+    margin-top: 1.25rem;
+  }
+
+  .toc {
+    display: none;
+  }
+
+  .pager {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-top: 4rem;
+    padding-top: 1.75rem;
+    border-top: 1px solid var(--border);
+  }
+
+  .pager a {
+    color: var(--text);
+    font-size: 0.95rem;
+    line-height: 1.45;
+    text-decoration: none;
+  }
+
+  .pager a:hover {
+    color: var(--gold-soft);
+  }
+
+  .pager span {
+    display: block;
+    margin-bottom: 0.3rem;
+    color: var(--text-subtle);
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .pager .newer {
+    grid-column: 2;
+    text-align: right;
+  }
+
+  /* Wide screens: contents in a sticky column beside the text. */
+  @media (min-width: 68rem) {
+    .post {
+      grid-template-columns: minmax(0, var(--measure)) 15rem;
+      justify-content: space-between;
+    }
+
+    .post-header,
+    .prose,
+    .pager {
+      grid-column: 1;
+    }
+
+    .toc {
+      display: block;
+      grid-column: 2;
+      grid-row: 2;
+    }
+
+    .toc nav {
+      position: sticky;
+      top: 1.5rem;
+      max-height: calc(100vh - 3rem);
+      padding-left: 1.25rem;
+      border-left: 1px solid var(--border);
+      overflow-y: auto;
+      scrollbar-width: thin;
+    }
+
+    .toc p {
+      margin: 0 0 0.6rem;
+      color: var(--text-subtle);
+      font-size: 0.7rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .toc ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .toc li {
+      margin-block: 0.4rem;
+      font-size: 0.78rem;
+      line-height: 1.45;
+    }
+
+    .toc .depth-1 {
+      padding-left: 0.85rem;
+    }
+
+    .toc .depth-2 {
+      padding-left: 1.7rem;
+    }
+
+    .toc a {
+      color: var(--text-subtle);
+      text-decoration: none;
+    }
+
+    .toc a:hover {
+      color: var(--text);
+    }
+
+    .toc a:global(.active) {
+      color: var(--gold-soft);
+    }
+  }
+</style>

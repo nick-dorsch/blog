@@ -1,0 +1,117 @@
+---
+import PostCard from './PostCard.astro';
+import type { Post } from '../lib/posts';
+
+interface Props {
+  posts: Post[];
+  tags: { tag: string; slug: string; count: number }[];
+  /** Slug of the tag being filtered on, if any. */
+  current?: string;
+}
+
+const { posts, tags, current } = Astro.props;
+---
+
+<div class="shell feed">
+  <div class="posts">
+    {posts.map((post, i) => <PostCard post={post} eager={i < 2} />)}
+  </div>
+  <aside class="filter">
+    <nav aria-labelledby="filter-title">
+      <p id="filter-title">Tags</p>
+      <ul>
+        {
+          tags.map(({ tag, slug, count }) => {
+            const active = slug === current;
+            return (
+              <li>
+                {/* Clicking the active tag clears the filter. */}
+                <a
+                  class="tag"
+                  href={active ? '/' : `/tags/${slug}/`}
+                  aria-current={active ? 'page' : undefined}
+                  title={active ? 'Show all posts' : undefined}
+                >
+                  {tag}
+                  <span class="count">{count}</span>
+                </a>
+              </li>
+            );
+          })
+        }
+      </ul>
+    </nav>
+  </aside>
+</div>
+
+<style>
+  /* Posts in a centred column, tags in the gutter to its right. */
+  .feed {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 51rem) minmax(0, 1fr);
+    column-gap: 2.5rem;
+    max-width: none;
+  }
+
+  .posts {
+    grid-column: 2;
+  }
+
+  .posts :global(.card:first-child) {
+    padding-top: 0;
+  }
+
+  .posts :global(.card:last-child) {
+    border-bottom: 0;
+  }
+
+  .filter {
+    grid-column: 3;
+  }
+
+  .filter nav {
+    position: sticky;
+    top: 1.5rem;
+    max-width: 13rem;
+  }
+
+  .filter p {
+    margin: 0 0 0.75rem;
+    color: var(--text-subtle);
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .filter ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  /* No gutter to use: the tags follow the posts instead. */
+  @media (max-width: 72rem) {
+    .feed {
+      grid-template-columns: minmax(0, 51rem);
+      justify-content: center;
+    }
+
+    .posts,
+    .filter {
+      grid-column: 1;
+    }
+
+    .filter {
+      margin-top: 2rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .filter nav {
+      max-width: none;
+    }
+  }
+</style>

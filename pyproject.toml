@@ -3,38 +3,29 @@ requires = ["setuptools>=45", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "blog"
-version = "0.1.0"
-description = "Add your description here"
+name = "blogplots"
+version = "0.2.0"
+description = "Shared plotting code and figure tooling for the blog"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "altair>=5.5.0",
-    "ldstats",
-    "resgo",
-    "matplotlib>=3.10.1",
+    "vl-convert-python>=1.7.0",
     "numpy>=2.2.4",
     "pandas>=2.2.3",
-    "plotly>=6.0.1",
-    "quarto>=0.1.0",
     "scipy>=1.15.3",
-    "seaborn>=0.13.2",
-    "shiny>=1.6.1",
-    "shinylive>=0.8.7",
-    "yfinance>=0.2.61",
-    "jupyter-cache>=1.0.1",
+    "matplotlib>=3.10.1",
     "pymc>=6.0.1",
-    "graphviz>=0.21",
     "drisk>=0.1.1",
+    "graphviz>=0.21",
+    "yfinance>=0.2.61",
 ]
 
-[tool.uv.sources]
-ldstats = { path = "../ldstats", editable = true }
-resgo = { path = "../resgo/backend/", editable = true}
+# The two Resgo posts also need the private `resgo` and `ldstats` packages.
+# They are not listed here because a missing path dependency breaks `uv sync`
+# for every other post. Install them into the environment by hand when
+# regenerating those figures:
+#   uv pip install -e ../resgo/backend -e ../ldstats
 
-[tool.setuptools.packages.find]
-where = ["."]
-include = ["src*"]
-
-[tool.setuptools.package-dir]
-"" = "."
+[tool.setuptools]
+packages = ["blogplots"]

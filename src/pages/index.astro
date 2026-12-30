@@ -1,0 +1,11 @@
+---
+import Base from '../layouts/Base.astro';
+import Feed from '../components/Feed.astro';
+import { countTags, getPosts } from '../lib/posts';
+
+const posts = await getPosts();
+---
+
+<Base>
+  <Feed posts={posts} tags={countTags(posts)} />
+</Base>
