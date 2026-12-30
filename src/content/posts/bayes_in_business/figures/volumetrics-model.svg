@@ -1,0 +1,145 @@
+<svg width="793pt" height="314pt"
+ viewBox="0.00 0.00 793.00 314.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 310)">
+
+<g id="clust1" class="cluster">
+<title>cluster25</title>
+<path fill="none" stroke="#d5c2a6" d="M295.41,-67.75C295.41,-67.75 765.41,-67.75 765.41,-67.75 771.41,-67.75 777.41,-73.75 777.41,-79.75 777.41,-79.75 777.41,-181.5 777.41,-181.5 777.41,-187.5 771.41,-193.5 765.41,-193.5 765.41,-193.5 295.41,-193.5 295.41,-193.5 289.41,-193.5 283.41,-187.5 283.41,-181.5 283.41,-181.5 283.41,-79.75 283.41,-79.75 283.41,-73.75 289.41,-67.75 295.41,-67.75"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="760.41" y="-75.7" font-family="Merriweather, serif" font-size="14.00">25</text>
+</g>
+<!-- sw_mu -->
+<g id="node1" class="node">
+<title>sw_mu</title>
+<ellipse fill="none" stroke="#d5c2a6" cx="343.41" cy="-263.75" rx="45.79" ry="42.25"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="343.41" y="-276.32" font-family="Merriweather, serif" font-size="14.00">sw_mu</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="343.41" y="-259.07" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="343.41" y="-241.82" font-family="Merriweather, serif" font-size="14.00">Beta</text>
+</g>
+<!-- stoiip_stb -->
+<g id="node3" class="node">
+<title>stoiip_stb</title>
+<polygon fill="none" stroke="#d5c2a6" points="273.16,-173.12 159.66,-173.12 159.66,-113.37 273.16,-113.37 273.16,-173.12"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="216.41" y="-155.82" font-family="Merriweather, serif" font-size="14.00">stoiip_stb</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="216.41" y="-138.57" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="216.41" y="-121.32" font-family="Merriweather, serif" font-size="14.00">Deterministic</text>
+</g>
+<!-- sw_mu&#45;&gt;stoiip_stb -->
+<g id="edge8" class="edge">
+<title>sw_mu&#45;&gt;stoiip_stb</title>
+<path fill="none" stroke="#d5c2a6" d="M311.69,-233.15C294.74,-217.34 273.72,-197.73 255.74,-180.95"/>
+<polygon fill="#d5c2a6" stroke="#d5c2a6" points="258.53,-178.76 248.83,-174.5 253.75,-183.88 258.53,-178.76"/>
+</g>
+<!-- sw_obs -->
+<g id="node8" class="node">
+<title>sw_obs</title>
+<ellipse fill="#3f342a" stroke="#d5c2a6" cx="340.41" cy="-143.25" rx="48.97" ry="42.25"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="340.41" y="-155.82" font-family="Merriweather, serif" font-size="14.00">sw_obs</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="340.41" y="-138.57" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="340.41" y="-121.32" font-family="Merriweather, serif" font-size="14.00">Normal</text>
+</g>
+<!-- sw_mu&#45;&gt;sw_obs -->
+<g id="edge2" class="edge">
+<title>sw_mu&#45;&gt;sw_obs</title>
+<path fill="none" stroke="#d5c2a6" d="M342.36,-221.3C342.16,-213.5 341.95,-205.24 341.75,-197.15"/>
+<polygon fill="#d5c2a6" stroke="#d5c2a6" points="345.25,-197.29 341.5,-187.38 338.25,-197.47 345.25,-197.29"/>
+</g>
+<!-- phi_mu -->
+<g id="node2" class="node">
+<title>phi_mu</title>
+<ellipse fill="none" stroke="#d5c2a6" cx="469.41" cy="-263.75" rx="47.91" ry="42.25"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="469.41" y="-276.32" font-family="Merriweather, serif" font-size="14.00">phi_mu</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="469.41" y="-259.07" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="469.41" y="-241.82" font-family="Merriweather, serif" font-size="14.00">Beta</text>
+</g>
+<!-- phi_mu&#45;&gt;stoiip_stb -->
+<g id="edge5" class="edge">
+<title>phi_mu&#45;&gt;stoiip_stb</title>
+<path fill="none" stroke="#d5c2a6" d="M431.39,-237.9C421,-231.89 409.53,-225.93 398.41,-221.5 347.92,-201.41 328.4,-217 279.41,-193.5 271.92,-189.91 264.49,-185.31 257.51,-180.36"/>
+<polygon fill="#d5c2a6" stroke="#d5c2a6" points="259.6,-177.56 249.5,-174.38 255.41,-183.17 259.6,-177.56"/>
+</g>
+<!-- porosity_obs -->
+<g id="node10" class="node">
+<title>porosity_obs</title>
+<ellipse fill="#3f342a" stroke="#d5c2a6" cx="482.41" cy="-143.25" rx="74.95" ry="42.25"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="482.41" y="-155.82" font-family="Merriweather, serif" font-size="14.00">porosity_obs</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="482.41" y="-138.57" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="482.41" y="-121.32" font-family="Merriweather, serif" font-size="14.00">Normal</text>
+</g>
+<!-- phi_mu&#45;&gt;porosity_obs -->
+<g id="edge1" class="edge">
+<title>phi_mu&#45;&gt;porosity_obs</title>
+<path fill="none" stroke="#d5c2a6" d="M473.95,-221.3C474.81,-213.5 475.72,-205.24 476.6,-197.15"/>
+<polygon fill="#d5c2a6" stroke="#d5c2a6" points="480.06,-197.7 477.68,-187.38 473.11,-196.93 480.06,-197.7"/>
+</g>
+<!-- stoiip_mmbbl -->
+<g id="node4" class="node">
+<title>stoiip_mmbbl</title>
+<polygon fill="none" stroke="#d5c2a6" points="273.16,-59.75 159.66,-59.75 159.66,0 273.16,0 273.16,-59.75"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="216.41" y="-42.45" font-family="Merriweather, serif" font-size="14.00">stoiip_mmbbl</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="216.41" y="-25.2" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="216.41" y="-7.95" font-family="Merriweather, serif" font-size="14.00">Deterministic</text>
+</g>
+<!-- stoiip_stb&#45;&gt;stoiip_mmbbl -->
+<g id="edge9" class="edge">
+<title>stoiip_stb&#45;&gt;stoiip_mmbbl</title>
+<path fill="none" stroke="#d5c2a6" d="M216.41,-112.99C216.41,-100.2 216.41,-84.99 216.41,-71.15"/>
+<polygon fill="#d5c2a6" stroke="#d5c2a6" points="219.91,-71.46 216.41,-61.46 212.91,-71.46 219.91,-71.46"/>
+</g>
+<!-- bo -->
+<g id="node5" class="node">
+<title>bo</title>
+<ellipse fill="none" stroke="#d5c2a6" cx="214.41" cy="-263.75" rx="65.41" ry="42.25"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="214.41" y="-276.32" font-family="Merriweather, serif" font-size="14.00">bo</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="214.41" y="-259.07" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="214.41" y="-241.82" font-family="Merriweather, serif" font-size="14.00">Lognormal</text>
+</g>
+<!-- bo&#45;&gt;stoiip_stb -->
+<g id="edge6" class="edge">
+<title>bo&#45;&gt;stoiip_stb</title>
+<path fill="none" stroke="#d5c2a6" d="M215.11,-221.3C215.31,-209.49 215.52,-196.64 215.72,-184.87"/>
+<polygon fill="#d5c2a6" stroke="#d5c2a6" points="219.22,-185.12 215.89,-175.06 212.22,-185 219.22,-185.12"/>
+</g>
+<!-- grv_acft -->
+<g id="node6" class="node">
+<title>grv_acft</title>
+<ellipse fill="none" stroke="#d5c2a6" cx="65.41" cy="-263.75" rx="65.41" ry="42.25"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="65.41" y="-276.32" font-family="Merriweather, serif" font-size="14.00">grv_acft</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="65.41" y="-259.07" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="65.41" y="-241.82" font-family="Merriweather, serif" font-size="14.00">Lognormal</text>
+</g>
+<!-- grv_acft&#45;&gt;stoiip_stb -->
+<g id="edge7" class="edge">
+<title>grv_acft&#45;&gt;stoiip_stb</title>
+<path fill="none" stroke="#d5c2a6" d="M106.27,-230.68C126.05,-215.16 149.88,-196.45 170.31,-180.42"/>
+<polygon fill="#d5c2a6" stroke="#d5c2a6" points="172.24,-183.36 177.94,-174.44 167.91,-177.86 172.24,-183.36"/>
+</g>
+<!-- ntg_mu -->
+<g id="node7" class="node">
+<title>ntg_mu</title>
+<ellipse fill="none" stroke="#d5c2a6" cx="628.41" cy="-263.75" rx="48.97" ry="42.25"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="628.41" y="-276.32" font-family="Merriweather, serif" font-size="14.00">ntg_mu</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="628.41" y="-259.07" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="628.41" y="-241.82" font-family="Merriweather, serif" font-size="14.00">Beta</text>
+</g>
+<!-- ntg_mu&#45;&gt;stoiip_stb -->
+<g id="edge4" class="edge">
+<title>ntg_mu&#45;&gt;stoiip_stb</title>
+<path fill="none" stroke="#d5c2a6" d="M585.6,-242.42C567.68,-234.71 546.4,-226.57 526.41,-221.5 419.32,-194.32 381.67,-235.32 279.41,-193.5 271.28,-190.17 263.31,-185.48 255.94,-180.31"/>
+<polygon fill="#d5c2a6" stroke="#d5c2a6" points="258.24,-177.66 248.15,-174.46 254.04,-183.26 258.24,-177.66"/>
+</g>
+<!-- net_to_gross_obs -->
+<g id="node9" class="node">
+<title>net_to_gross_obs</title>
+<ellipse fill="#3f342a" stroke="#d5c2a6" cx="672.41" cy="-143.25" rx="97.23" ry="42.25"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="672.41" y="-155.82" font-family="Merriweather, serif" font-size="14.00">net_to_gross_obs</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="672.41" y="-138.57" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="672.41" y="-121.32" font-family="Merriweather, serif" font-size="14.00">Normal</text>
+</g>
+<!-- ntg_mu&#45;&gt;net_to_gross_obs -->
+<g id="edge3" class="edge">
+<title>ntg_mu&#45;&gt;net_to_gross_obs</title>
+<path fill="none" stroke="#d5c2a6" d="M643.18,-222.96C646.41,-214.26 649.87,-204.93 653.25,-195.85"/>
+<polygon fill="#d5c2a6" stroke="#d5c2a6" points="656.42,-197.36 656.62,-186.77 649.86,-194.92 656.42,-197.36"/>
+</g>
+</g>
+</svg>

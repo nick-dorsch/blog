@@ -1,0 +1,171 @@
+<svg width="995pt" height="375pt"
+ viewBox="0.00 0.00 995.00 375.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 370.75)">
+
+<g id="clust1" class="cluster">
+<title>cluster5</title>
+<path fill="none" stroke="#d5c2a6" d="M228.39,-8C228.39,-8 662.39,-8 662.39,-8 668.39,-8 674.39,-14 674.39,-20 674.39,-20 674.39,-229.87 674.39,-229.87 674.39,-235.87 668.39,-241.87 662.39,-241.87 662.39,-241.87 228.39,-241.87 228.39,-241.87 222.39,-241.87 216.39,-235.87 216.39,-229.87 216.39,-229.87 216.39,-20 216.39,-20 216.39,-14 222.39,-8 228.39,-8"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="661.89" y="-15.95" font-family="Merriweather, serif" font-size="14.00">5</text>
+</g>
+<!-- gas_intercept -->
+<g id="node1" class="node">
+<title>gas_intercept</title>
+<ellipse fill="none" stroke="#d5c2a6" cx="441.39" cy="-324.5" rx="79.73" ry="42.25"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="441.39" y="-337.07" font-family="Merriweather, serif" font-size="14.00">gas_intercept</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="441.39" y="-319.82" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="441.39" y="-302.57" font-family="Merriweather, serif" font-size="14.00">Normal</text>
+</g>
+<!-- contact_depth_mss -->
+<g id="node2" class="node">
+<title>contact_depth_mss</title>
+<polygon fill="none" stroke="#d5c2a6" points="208.27,-233.87 56.52,-233.87 56.52,-174.12 208.27,-174.12 208.27,-233.87"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="132.39" y="-216.57" font-family="Merriweather, serif" font-size="14.00">contact_depth_mss</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="132.39" y="-199.32" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="132.39" y="-182.07" font-family="Merriweather, serif" font-size="14.00">Deterministic</text>
+</g>
+<!-- gas_intercept&#45;&gt;contact_depth_mss -->
+<g id="edge12" class="edge">
+<title>gas_intercept&#45;&gt;contact_depth_mss</title>
+<path fill="none" stroke="#d5c2a6" d="M384.3,-294.84C374.14,-290.29 363.56,-285.89 353.39,-282.25 292.51,-260.43 272.86,-269.22 212.39,-246.25 206.73,-244.1 200.95,-241.65 195.22,-239.05"/>
+<polygon fill="#d5c2a6" stroke="#d5c2a6" points="196.89,-235.97 186.35,-234.88 193.91,-242.31 196.89,-235.97"/>
+</g>
+<!-- gas_pressure_mu -->
+<g id="node10" class="node">
+<title>gas_pressure_mu</title>
+<polygon fill="none" stroke="#d5c2a6" points="636.27,-233.87 496.52,-233.87 496.52,-174.12 636.27,-174.12 636.27,-233.87"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="566.39" y="-216.57" font-family="Merriweather, serif" font-size="14.00">gas_pressure_mu</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="566.39" y="-199.32" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="566.39" y="-182.07" font-family="Merriweather, serif" font-size="14.00">Deterministic</text>
+</g>
+<!-- gas_intercept&#45;&gt;gas_pressure_mu -->
+<g id="edge4" class="edge">
+<title>gas_intercept&#45;&gt;gas_pressure_mu</title>
+<path fill="none" stroke="#d5c2a6" d="M479.58,-287.3C494.72,-272.94 512.12,-256.45 527.35,-242.01"/>
+<polygon fill="#d5c2a6" stroke="#d5c2a6" points="529.61,-244.69 534.46,-235.27 524.8,-239.61 529.61,-244.69"/>
+</g>
+<!-- gas_slope -->
+<g id="node3" class="node">
+<title>gas_slope</title>
+<ellipse fill="none" stroke="#d5c2a6" cx="599.39" cy="-324.5" rx="60.1" ry="42.25"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="599.39" y="-337.07" font-family="Merriweather, serif" font-size="14.00">gas_slope</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="599.39" y="-319.82" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="599.39" y="-302.57" font-family="Merriweather, serif" font-size="14.00">Normal</text>
+</g>
+<!-- gas_slope&#45;&gt;contact_depth_mss -->
+<g id="edge9" class="edge">
+<title>gas_slope&#45;&gt;contact_depth_mss</title>
+<path fill="none" stroke="#d5c2a6" d="M556.96,-294.35C548.47,-289.62 539.38,-285.29 530.39,-282.25 395.64,-236.73 348.51,-287.52 212.39,-246.25 205.82,-244.25 199.14,-241.73 192.59,-238.91"/>
+<polygon fill="#d5c2a6" stroke="#d5c2a6" points="194.37,-235.88 183.82,-234.91 191.46,-242.24 194.37,-235.88"/>
+</g>
+<!-- gas_slope&#45;&gt;gas_pressure_mu -->
+<g id="edge3" class="edge">
+<title>gas_slope&#45;&gt;gas_pressure_mu</title>
+<path fill="none" stroke="#d5c2a6" d="M588.04,-282.72C584.64,-270.52 580.92,-257.16 577.54,-245.01"/>
+<polygon fill="#d5c2a6" stroke="#d5c2a6" points="581,-244.41 574.95,-235.72 574.26,-246.29 581,-244.41"/>
+</g>
+<!-- water_intercept -->
+<g id="node4" class="node">
+<title>water_intercept</title>
+<ellipse fill="none" stroke="#d5c2a6" cx="91.39" cy="-324.5" rx="91.39" ry="42.25"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="91.39" y="-337.07" font-family="Merriweather, serif" font-size="14.00">water_intercept</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="91.39" y="-319.82" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="91.39" y="-302.57" font-family="Merriweather, serif" font-size="14.00">Normal</text>
+</g>
+<!-- water_intercept&#45;&gt;contact_depth_mss -->
+<g id="edge11" class="edge">
+<title>water_intercept&#45;&gt;contact_depth_mss</title>
+<path fill="none" stroke="#d5c2a6" d="M105.62,-282.39C109.83,-270.2 114.44,-256.89 118.62,-244.8"/>
+<polygon fill="#d5c2a6" stroke="#d5c2a6" points="121.87,-246.12 121.83,-235.53 115.25,-243.83 121.87,-246.12"/>
+</g>
+<!-- water_pressure_mu -->
+<g id="node8" class="node">
+<title>water_pressure_mu</title>
+<polygon fill="none" stroke="#d5c2a6" points="382.52,-233.87 226.27,-233.87 226.27,-174.12 382.52,-174.12 382.52,-233.87"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="304.39" y="-216.57" font-family="Merriweather, serif" font-size="14.00">water_pressure_mu</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="304.39" y="-199.32" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="304.39" y="-182.07" font-family="Merriweather, serif" font-size="14.00">Deterministic</text>
+</g>
+<!-- water_intercept&#45;&gt;water_pressure_mu -->
+<g id="edge1" class="edge">
+<title>water_intercept&#45;&gt;water_pressure_mu</title>
+<path fill="none" stroke="#d5c2a6" d="M149.03,-291.43C177.81,-275.42 212.67,-256.03 242.07,-239.67"/>
+<polygon fill="#d5c2a6" stroke="#d5c2a6" points="243.45,-242.91 250.49,-234.99 240.05,-236.79 243.45,-242.91"/>
+</g>
+<!-- water_sigma -->
+<g id="node5" class="node">
+<title>water_sigma</title>
+<ellipse fill="none" stroke="#d5c2a6" cx="757.39" cy="-204" rx="75.48" ry="42.25"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="757.39" y="-216.57" font-family="Merriweather, serif" font-size="14.00">water_sigma</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="757.39" y="-199.32" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="757.39" y="-182.07" font-family="Merriweather, serif" font-size="14.00">Halfnormal</text>
+</g>
+<!-- water_pressure_obs -->
+<g id="node9" class="node">
+<title>water_pressure_obs</title>
+<ellipse fill="#3f342a" stroke="#d5c2a6" cx="336.39" cy="-83.5" rx="112.08" ry="42.25"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="336.39" y="-96.07" font-family="Merriweather, serif" font-size="14.00">water_pressure_obs</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="336.39" y="-78.82" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="336.39" y="-61.57" font-family="Merriweather, serif" font-size="14.00">Normal</text>
+</g>
+<!-- water_sigma&#45;&gt;water_pressure_obs -->
+<g id="edge6" class="edge">
+<title>water_sigma&#45;&gt;water_pressure_obs</title>
+<path fill="none" stroke="#d5c2a6" d="M705.73,-173.06C696.82,-168.76 687.5,-164.78 678.39,-161.75 583.97,-130.32 553.94,-149.89 457.39,-125.75 447.33,-123.23 436.9,-120.26 426.58,-117.08"/>
+<polygon fill="#d5c2a6" stroke="#d5c2a6" points="427.92,-113.83 417.33,-114.16 425.81,-120.51 427.92,-113.83"/>
+</g>
+<!-- gas_sigma -->
+<g id="node6" class="node">
+<title>gas_sigma</title>
+<ellipse fill="none" stroke="#d5c2a6" cx="919.39" cy="-204" rx="68.06" ry="42.25"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="919.39" y="-216.57" font-family="Merriweather, serif" font-size="14.00">gas_sigma</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="919.39" y="-199.32" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="919.39" y="-182.07" font-family="Merriweather, serif" font-size="14.00">Halfnormal</text>
+</g>
+<!-- gas_pressure_obs -->
+<g id="node11" class="node">
+<title>gas_pressure_obs</title>
+<ellipse fill="#3f342a" stroke="#d5c2a6" cx="566.39" cy="-83.5" rx="100.41" ry="42.25"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="566.39" y="-96.07" font-family="Merriweather, serif" font-size="14.00">gas_pressure_obs</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="566.39" y="-78.82" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="566.39" y="-61.57" font-family="Merriweather, serif" font-size="14.00">Normal</text>
+</g>
+<!-- gas_sigma&#45;&gt;gas_pressure_obs -->
+<g id="edge7" class="edge">
+<title>gas_sigma&#45;&gt;gas_pressure_obs</title>
+<path fill="none" stroke="#d5c2a6" d="M869.79,-174.76C860.51,-170.06 850.78,-165.5 841.39,-161.75 784.54,-139.03 718.56,-120.26 665.48,-106.91"/>
+<polygon fill="#d5c2a6" stroke="#d5c2a6" points="666.37,-103.52 655.82,-104.51 664.68,-110.32 666.37,-103.52"/>
+</g>
+<!-- water_slope -->
+<g id="node7" class="node">
+<title>water_slope</title>
+<ellipse fill="none" stroke="#d5c2a6" cx="272.39" cy="-324.5" rx="71.77" ry="42.25"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="272.39" y="-337.07" font-family="Merriweather, serif" font-size="14.00">water_slope</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="272.39" y="-319.82" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="272.39" y="-302.57" font-family="Merriweather, serif" font-size="14.00">Normal</text>
+</g>
+<!-- water_slope&#45;&gt;contact_depth_mss -->
+<g id="edge10" class="edge">
+<title>water_slope&#45;&gt;contact_depth_mss</title>
+<path fill="none" stroke="#d5c2a6" d="M231.9,-289.22C214.13,-274.19 193.26,-256.52 175.24,-241.26"/>
+<polygon fill="#d5c2a6" stroke="#d5c2a6" points="177.69,-238.75 167.8,-234.96 173.17,-244.1 177.69,-238.75"/>
+</g>
+<!-- water_slope&#45;&gt;water_pressure_mu -->
+<g id="edge2" class="edge">
+<title>water_slope&#45;&gt;water_pressure_mu</title>
+<path fill="none" stroke="#d5c2a6" d="M283.5,-282.39C286.75,-270.33 290.31,-257.16 293.55,-245.17"/>
+<polygon fill="#d5c2a6" stroke="#d5c2a6" points="296.91,-246.13 296.14,-235.56 290.16,-244.3 296.91,-246.13"/>
+</g>
+<!-- water_pressure_mu&#45;&gt;water_pressure_obs -->
+<g id="edge5" class="edge">
+<title>water_pressure_mu&#45;&gt;water_pressure_obs</title>
+<path fill="none" stroke="#d5c2a6" d="M312.3,-173.71C315.31,-162.57 318.83,-149.53 322.24,-136.9"/>
+<polygon fill="#d5c2a6" stroke="#d5c2a6" points="325.57,-138 324.8,-127.43 318.81,-136.18 325.57,-138"/>
+</g>
+<!-- gas_pressure_mu&#45;&gt;gas_pressure_obs -->
+<g id="edge8" class="edge">
+<title>gas_pressure_mu&#45;&gt;gas_pressure_obs</title>
+<path fill="none" stroke="#d5c2a6" d="M566.39,-173.71C566.39,-162.69 566.39,-149.79 566.39,-137.29"/>
+<polygon fill="#d5c2a6" stroke="#d5c2a6" points="569.89,-137.49 566.39,-127.49 562.89,-137.49 569.89,-137.49"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,128 @@
+---
+import { Image } from 'astro:assets';
+import TagList from './TagList.astro';
+import { excerpt, formatDate, slugOf, type Post } from '../lib/posts';
+
+interface Props {
+  post: Post;
+  /** Load the thumbnail eagerly for cards at the top of the page. */
+  eager?: boolean;
+}
+
+const { post, eager = false } = Astro.props;
+const { title, subtitle, date, tags, image, draft } = post.data;
+const href = `/posts/${slugOf(post)}/`;
+const preview = excerpt(post);
+---
+
+<article class="card">
+  <a class="thumb" href={href} tabindex="-1" aria-hidden="true">
+    {
+      image ? (
+        <Image src={image} alt="" width={480} loading={eager ? 'eager' : 'lazy'} />
+      ) : (
+        <span class="thumb-empty" />
+      )
+    }
+  </a>
+  <div class="body">
+    <p class="meta">
+      <time datetime={date.toISOString()}>{formatDate(date)}</time>
+      {draft && <span class="draft">Draft</span>}
+    </p>
+    <h2><a href={href}>{title}</a></h2>
+    {subtitle && <p class="subtitle">{subtitle}</p>}
+    {preview && <p class="preview">{preview}</p>}
+    <TagList tags={tags} />
+  </div>
+</article>
+
+<style>
+  .card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 15rem;
+    gap: 1.75rem;
+    align-items: center;
+    padding-block: 1.75rem;
+    border-bottom: 1px solid var(--border);
+  }
+
+  /* The whole image at its own proportions: no frame, no cropping. */
+  .thumb {
+    display: block;
+    order: 2; /* text on the left, thumbnail on the right */
+  }
+
+  .thumb :global(img) {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 14rem;
+    object-fit: contain;
+  }
+
+  .meta {
+    display: flex;
+    gap: 0.75rem;
+    margin: 0 0 0.35rem;
+  }
+
+  .draft {
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+
+  h2 {
+    margin: 0;
+    font-size: 1.4rem;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+
+  h2 a {
+    color: var(--text);
+    text-decoration: none;
+  }
+
+  h2 a:hover {
+    color: var(--gold-soft);
+  }
+
+  .subtitle {
+    margin: 0.4rem 0 0;
+    color: var(--text-muted);
+    font-size: 0.92rem;
+    line-height: 1.6;
+  }
+
+  /* The opening lines of the post, cut off after three. */
+  .preview {
+    display: -webkit-box;
+    margin: 0.65rem 0 0;
+    color: var(--text-subtle);
+    font-size: 0.82rem;
+    line-height: 1.65;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    overflow: hidden;
+  }
+
+  .body :global(.tags) {
+    margin-top: 0.9rem;
+  }
+
+  @media (max-width: 40rem) {
+    .card {
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+
+    /* Stacked: the thumbnail goes back above the text. */
+    .thumb {
+      order: 0;
+    }
+  }
+</style>

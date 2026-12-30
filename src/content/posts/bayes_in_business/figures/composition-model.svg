@@ -1,0 +1,104 @@
+<svg width="416pt" height="551pt"
+ viewBox="0.00 0.00 416.00 551.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 547)">
+
+<g id="clust1" class="cluster">
+<title>clustercomponent (9)</title>
+<path fill="none" stroke="#d5c2a6" d="M236.91,-409.25C236.91,-409.25 376.91,-409.25 376.91,-409.25 382.91,-409.25 388.91,-415.25 388.91,-421.25 388.91,-421.25 388.91,-523 388.91,-523 388.91,-529 382.91,-535 376.91,-535 376.91,-535 236.91,-535 236.91,-535 230.91,-535 224.91,-529 224.91,-523 224.91,-523 224.91,-421.25 224.91,-421.25 224.91,-415.25 230.91,-409.25 236.91,-409.25"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="329.53" y="-417.2" font-family="Merriweather, serif" font-size="14.00">component (9)</text>
+</g>
+<g id="clust2" class="cluster">
+<title>clusterreservoir (3) x component (9)</title>
+<path fill="none" stroke="#d5c2a6" d="M186.91,-275.5C186.91,-275.5 387.91,-275.5 387.91,-275.5 393.91,-275.5 399.91,-281.5 399.91,-287.5 399.91,-287.5 399.91,-389.25 399.91,-389.25 399.91,-395.25 393.91,-401.25 387.91,-401.25 387.91,-401.25 186.91,-401.25 186.91,-401.25 180.91,-401.25 174.91,-395.25 174.91,-389.25 174.91,-389.25 174.91,-287.5 174.91,-287.5 174.91,-281.5 180.91,-275.5 186.91,-275.5"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="287.28" y="-283.45" font-family="Merriweather, serif" font-size="14.00">reservoir (3) x component (9)</text>
+</g>
+<g id="clust3" class="cluster">
+<title>clustersample_group (15) x component (9)</title>
+<path fill="none" stroke="#d5c2a6" d="M79.91,-141.75C79.91,-141.75 324.91,-141.75 324.91,-141.75 330.91,-141.75 336.91,-147.75 336.91,-153.75 336.91,-153.75 336.91,-255.5 336.91,-255.5 336.91,-261.5 330.91,-267.5 324.91,-267.5 324.91,-267.5 79.91,-267.5 79.91,-267.5 73.91,-267.5 67.91,-261.5 67.91,-255.5 67.91,-255.5 67.91,-153.75 67.91,-153.75 67.91,-147.75 73.91,-141.75 79.91,-141.75"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="202.53" y="-149.7" font-family="Merriweather, serif" font-size="14.00">sample_group (15) x component (9)</text>
+</g>
+<g id="clust4" class="cluster">
+<title>clustersample (21) x component (9)</title>
+<path fill="none" stroke="#d5c2a6" d="M90.91,-8C90.91,-8 286.91,-8 286.91,-8 292.91,-8 298.91,-14 298.91,-20 298.91,-20 298.91,-121.75 298.91,-121.75 298.91,-127.75 292.91,-133.75 286.91,-133.75 286.91,-133.75 90.91,-133.75 90.91,-133.75 84.91,-133.75 78.91,-127.75 78.91,-121.75 78.91,-121.75 78.91,-20 78.91,-20 78.91,-14 84.91,-8 90.91,-8"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="188.91" y="-15.95" font-family="Merriweather, serif" font-size="14.00">sample (21) x component (9)</text>
+</g>
+<!-- group_pooling -->
+<g id="node1" class="node">
+<title>group_pooling</title>
+<ellipse fill="none" stroke="#d5c2a6" cx="82.91" cy="-351" rx="82.91" ry="42.25"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="82.91" y="-363.57" font-family="Merriweather, serif" font-size="14.00">group_pooling</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="82.91" y="-346.32" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="82.91" y="-329.07" font-family="Merriweather, serif" font-size="14.00">Exponential</text>
+</g>
+<!-- group_alpha -->
+<g id="node5" class="node">
+<title>group_alpha</title>
+<ellipse fill="none" stroke="#d5c2a6" cx="168.91" cy="-217.25" rx="73.36" ry="42.25"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="168.91" y="-229.82" font-family="Merriweather, serif" font-size="14.00">group_alpha</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="168.91" y="-212.57" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="168.91" y="-195.32" font-family="Merriweather, serif" font-size="14.00">Gamma</text>
+</g>
+<!-- group_pooling&#45;&gt;group_alpha -->
+<g id="edge3" class="edge">
+<title>group_pooling&#45;&gt;group_alpha</title>
+<path fill="none" stroke="#d5c2a6" d="M108.71,-310.47C117.72,-296.67 127.94,-281.02 137.36,-266.58"/>
+<polygon fill="#d5c2a6" stroke="#d5c2a6" points="140.06,-268.85 142.59,-258.56 134.2,-265.02 140.06,-268.85"/>
+</g>
+<!-- reservoir_pooling -->
+<g id="node2" class="node">
+<title>reservoir_pooling</title>
+<ellipse fill="none" stroke="#d5c2a6" cx="114.91" cy="-484.75" rx="99.35" ry="42.25"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="114.91" y="-497.32" font-family="Merriweather, serif" font-size="14.00">reservoir_pooling</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="114.91" y="-480.07" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="114.91" y="-462.82" font-family="Merriweather, serif" font-size="14.00">Exponential</text>
+</g>
+<!-- reservoir_alpha -->
+<g id="node4" class="node">
+<title>reservoir_alpha</title>
+<ellipse fill="none" stroke="#d5c2a6" cx="273.91" cy="-351" rx="89.8" ry="42.25"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="273.91" y="-363.57" font-family="Merriweather, serif" font-size="14.00">reservoir_alpha</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="273.91" y="-346.32" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="273.91" y="-329.07" font-family="Merriweather, serif" font-size="14.00">Gamma</text>
+</g>
+<!-- reservoir_pooling&#45;&gt;reservoir_alpha -->
+<g id="edge2" class="edge">
+<title>reservoir_pooling&#45;&gt;reservoir_alpha</title>
+<path fill="none" stroke="#d5c2a6" d="M159.62,-446.7C178.82,-430.79 201.4,-412.08 221.39,-395.51"/>
+<polygon fill="#d5c2a6" stroke="#d5c2a6" points="223.45,-398.36 228.91,-389.28 218.98,-392.97 223.45,-398.36"/>
+</g>
+<!-- global_alpha -->
+<g id="node3" class="node">
+<title>global_alpha</title>
+<ellipse fill="none" stroke="#d5c2a6" cx="306.91" cy="-484.75" rx="74.42" ry="42.25"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="306.91" y="-497.32" font-family="Merriweather, serif" font-size="14.00">global_alpha</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="306.91" y="-480.07" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="306.91" y="-462.82" font-family="Merriweather, serif" font-size="14.00">Gamma</text>
+</g>
+<!-- global_alpha&#45;&gt;reservoir_alpha -->
+<g id="edge1" class="edge">
+<title>global_alpha&#45;&gt;reservoir_alpha</title>
+<path fill="none" stroke="#d5c2a6" d="M296.56,-442.42C293.52,-430.28 290.15,-416.84 286.96,-404.12"/>
+<polygon fill="#d5c2a6" stroke="#d5c2a6" points="290.42,-403.49 284.59,-394.64 283.62,-405.2 290.42,-403.49"/>
+</g>
+<!-- reservoir_alpha&#45;&gt;group_alpha -->
+<g id="edge4" class="edge">
+<title>reservoir_alpha&#45;&gt;group_alpha</title>
+<path fill="none" stroke="#d5c2a6" d="M242.97,-311.18C231.34,-296.59 218,-279.85 205.88,-264.64"/>
+<polygon fill="#d5c2a6" stroke="#d5c2a6" points="208.81,-262.7 199.84,-257.07 203.34,-267.07 208.81,-262.7"/>
+</g>
+<!-- composition -->
+<g id="node6" class="node">
+<title>composition</title>
+<ellipse fill="#3f342a" stroke="#d5c2a6" cx="168.91" cy="-83.5" rx="72.3" ry="42.25"/>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="168.91" y="-96.07" font-family="Merriweather, serif" font-size="14.00">composition</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="168.91" y="-78.82" font-family="Merriweather, serif" font-size="14.00">~</text>
+<text fill="#f4e9d7" xml:space="preserve" text-anchor="middle" x="168.91" y="-61.57" font-family="Merriweather, serif" font-size="14.00">Dirichlet</text>
+</g>
+<!-- group_alpha&#45;&gt;composition -->
+<g id="edge5" class="edge">
+<title>group_alpha&#45;&gt;composition</title>
+<path fill="none" stroke="#d5c2a6" d="M168.91,-174.56C168.91,-162.67 168.91,-149.56 168.91,-137.11"/>
+<polygon fill="#d5c2a6" stroke="#d5c2a6" points="172.41,-137.43 168.91,-127.43 165.41,-137.43 172.41,-137.43"/>
+</g>
+</g>
+</svg>
