@@ -544,7 +544,7 @@ all upside from a platform capability perspective.
 The ability to serve GeoJSON from the database directly to GIS software or your custom
 frontend with queries as simple as this:
 
-```SQL
+```sql
 SELECT json_build_object(
   -- Query level metadata
   'type', 'FeatureCollection',
