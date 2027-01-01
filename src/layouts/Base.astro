@@ -45,8 +45,19 @@ const imageUrl = image ? new URL(image, Astro.site) : undefined;
       <div class="shell">
         <a class="site-title" href="/">{SITE.title}</a>
         <nav class="site-nav" aria-label="Links">
-          {SITE.links.map((link) => <a href={link.href}>{link.label}</a>)}
-          <a href="/rss.xml">RSS</a>
+          {
+            SITE.links.map((link) =>
+              link.icon ? (
+                <a class="icon-link" href={link.href} aria-label={link.label} title={link.label}>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d={link.icon} />
+                  </svg>
+                </a>
+              ) : (
+                <a href={link.href}>{link.label}</a>
+              ),
+            )
+          }
         </nav>
       </div>
     </header>
@@ -56,7 +67,6 @@ const imageUrl = image ? new URL(image, Astro.site) : undefined;
     <footer class="site-footer">
       <div class="shell">
         <span>© {new Date().getFullYear()} {SITE.author}</span>
-        <a href="/rss.xml">RSS feed</a>
       </div>
     </footer>
   </body>
